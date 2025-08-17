@@ -1,0 +1,18 @@
+html {
+    background-color: #101010;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+}
+
+canvas {
+    /* border: 1px solid #ffffff; */
+}
